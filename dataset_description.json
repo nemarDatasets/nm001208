@@ -1,0 +1,25 @@
+{
+  "Name": "EEG datasets of stroke patients",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Haijie Liu",
+    "Xiaodong Lv"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.21679035.v5",
+      "URL": "https://doi.org/10.6084/m9.figshare.21679035"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-023-02787-8",
+    "https://doi.org/10.6084/m9.figshare.21679035"
+  ],
+  "EthicsApprovals": [
+    "All experiments were approved by the Ethics Committee of Xuanwu Hospital of Capital Medical University (No. 2021-236)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
