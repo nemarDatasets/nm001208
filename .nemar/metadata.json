@@ -1,56 +1,15 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG datasets of stroke patients",
+  "description": "EEG recordings from 50 patients with acute ischemic stroke (aged 30-77 years, 1-30 days post-stroke) performing a left/right hand motor imagery task guided by on-screen cues and video of ipsilateral hand movement. The dataset supports brain-computer interface research and stroke rehabilitation studies. It is packaged in BIDS format with EDF recordings sampled at 500 Hz.",
+  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue indicating left or right hand, followed by a 4 s video of ipsilateral hand movement during which participants performed motor imagery, then a 2 s break. EEG was recorded at 500 Hz and stored as EDF files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Haijie Liu": {},
     "Xiaodong Lv": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.21679035.v5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41597-023-02787-8",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.6084/m9.figshare.21679035",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001208",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001208",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "EEG datasets of stroke patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "504 MB (51 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "EEG recordings from 50 patients with acute ischemic stroke (aged 30-77 years, 1-30 days post-stroke) performing a left/right hand motor imagery task guided by on-screen cues and video of ipsilateral hand movement. The dataset supports brain-computer interface research for stroke rehabilitation. It is a BIDS conversion of the figshare release, with EDF recordings sampled at 500 Hz.",
-  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue, followed by a 4 s video of ipsilateral hand movement during which participants performed motor imagery of the cued hand, then a 2 s break. EEG was recorded at 500 Hz and stored as EDF.",
   "keywords": [
     {
       "term": "EEG"
@@ -67,11 +26,56 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "stroke rehabilitation"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "acute ischemic stroke"
+      "term": "rehabilitation"
     }
   ],
-  "source_hash": "4311e9f803250f9a12984f8f5b826fcb5bc4eb166ea57ea55c4ad1900f251ce1"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.21679035.v5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02787-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.21679035",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001208",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001208",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "504 MB (51 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "6e7649bd9d9eb6d23c982a9a0958253092009b1155d0fdc93c623f684f242c9e"
 }
