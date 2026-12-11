@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG datasets of stroke patients",
-  "description": "EEG recordings from 50 patients with acute ischemic stroke (aged 30-77 years, 1-30 days post-stroke) performing a left/right hand motor imagery task guided by on-screen cues and video of ipsilateral hand movement. The dataset supports brain-computer interface research and stroke rehabilitation studies. It is packaged in BIDS format with EDF recordings sampled at 500 Hz.",
-  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue indicating left or right hand, followed by a 4 s video of ipsilateral hand movement during which participants performed motor imagery, then a 2 s break. EEG was recorded at 500 Hz and stored as EDF files.",
+  "description": "EEG recordings from 50 patients with acute ischemic stroke (aged 30-77 years, 1-30 days post-stroke) performing a left/right hand motor imagery task guided by on-screen cues and video of hand movement. The dataset supports brain-computer interface and stroke rehabilitation research. It is packaged in BIDS format from the original figshare release, with EDF recordings sampled at 500 Hz.",
+  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue for left or right hand, followed by 4 s of motor imagery while a video of the ipsilateral hand movement was displayed, then a 2 s break. EEG was recorded at 500 Hz and stored as EDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,15 +15,17 @@
       "term": "EEG"
     },
     {
-      "term": "motor imagery"
-    },
-    {
       "term": "Stroke",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "brain-computer interface"
+      "term": "motor imagery"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Electroencephalography",
@@ -31,7 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "rehabilitation"
+      "term": "stroke rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -77,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6e7649bd9d9eb6d23c982a9a0958253092009b1155d0fdc93c623f684f242c9e"
+  "source_hash": "76618125dd52f5c4dffcc1a5fbc61332b556e3d61c8cd8330fdef68534b6edeb"
 }
