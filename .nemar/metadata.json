@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG datasets of stroke patients",
-  "description": "This dataset contains EEG recordings from 50 patients with acute ischemic stroke, aged 30 to 77 years, collected during a hand motor imagery task. Participants imagined left or right hand movements while watching a video of the corresponding hand movement. The dataset is intended for brain-computer interface research in stroke rehabilitation. It is repackaged into BIDS format from the original figshare release.",
-  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue for left or right hand. Participants then performed motor imagery for 4 s while a video of ipsilateral hand movement was shown, followed by a 2 s break. EEG was recorded at 500 Hz and stored as EDF files.",
+  "description": "EEG recordings from 50 patients with acute ischemic stroke (aged 30-77 years, 1-30 days post-stroke) performing a left/right hand motor imagery task guided by on-screen cues and videos of hand movement. The dataset is intended for brain-computer interface research and stroke rehabilitation studies. It is repackaged into BIDS format from the original figshare release.",
+  "methods_description": "Participants sat in front of a computer screen with an arm resting on a pillow or table. Each trial began with a 2 s picture and text cue indicating left or right hand, followed by 4 s of motor imagery while a video of ipsilateral hand movement was displayed, then a 2 s break. EEG was recorded at 500 Hz and stored as EDF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "rehabilitation"
+      "term": "stroke rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "54d5531b26522d184ba7f6fc5b925b22a25d25e5d62978167880ee08e70d8aca"
+  "source_hash": "d2d86e07402b6e9e932708a5b2f696e10e0a800633ee51d257dadca8a6bc562e"
 }
